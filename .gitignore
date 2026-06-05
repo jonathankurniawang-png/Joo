@@ -1,0 +1,4 @@
+*.csv
+hasil_output/*
+!hasil_output/README.txt
+__pycache__/
